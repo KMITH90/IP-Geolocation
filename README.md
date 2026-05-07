@@ -6,7 +6,7 @@ The project was developed to improve understanding of API integration, real-time
 
 ---
 
-## 🚀 Features
+## Features
 
 - Detects geolocation details using IP address
 - Displays:
@@ -23,7 +23,7 @@ The project was developed to improve understanding of API integration, real-time
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Frontend
 - HTML
@@ -36,7 +36,7 @@ The project was developed to improve understanding of API integration, real-time
 
 ---
 
-## 📌 Project Objectives
+## Project Objectives
 
 - Learn API integration using JavaScript
 - Build a responsive web application
@@ -46,7 +46,7 @@ The project was developed to improve understanding of API integration, real-time
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. User enters an IP address
 2. The application sends a request to the IP Geolocation API
@@ -58,44 +58,7 @@ The project was developed to improve understanding of API integration, real-time
 
 ---
 
-## 🔍 Functionalities
-
-### 🌍 IP Lookup
-Fetches geolocation information for a given IP address.
-
-### 🗺️ Map Integration
-Displays location visually using Google Maps.
-
-### 📱 Responsive Design
-Works smoothly across desktop and mobile devices.
-
----
-
-## 📚 Learning Outcomes
-
-Through this project, I gained practical experience in:
-- API handling using JavaScript
-- JSON data processing
-- DOM manipulation
-- Responsive web design
-- Google Maps integration
-- Error handling in frontend applications
-
----
-
-## 🚧 Future Enhancements
-
-- Current location auto-detection
-- Dark mode support
-- Search history
-- Multiple IP tracking
-- Improved UI animations
-- Deployment support
-
----
-
-## 👩‍💻 By
+## By
 
 Mitra K  
-B.E Computer Science and Engineering  
-KGiSL Institute of Technology
+
